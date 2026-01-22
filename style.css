@@ -1,0 +1,11 @@
+img{
+    width: 500px;
+   display: block;
+   margin: auto;
+}
+body { 
+font-family: 'Arial';
+background: black;
+color: yellow;
+}
+h1 { text-align: center;}
